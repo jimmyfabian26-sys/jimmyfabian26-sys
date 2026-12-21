@@ -22,6 +22,7 @@ Creo aplicaciones y herramientas digitales orientadas a resolver problemas reale
 <img src="https://img.shields.io/badge/Web%20%2F%20Windows-243647?style=flat-square&logo=electron&logoColor=AFCCE8" alt="Web y Windows" />
 <img src="https://img.shields.io/badge/C%C3%B3digo%20p%C3%BAblico-22544A?style=flat-square" alt="Código público" />
 <p><a href="https://q-link-jet.vercel.app"><strong>Probar web</strong></a> · <a href="https://github.com/jimmyfabian26-sys/q-link">Repositorio</a></p>
+<p><a href="https://apps.microsoft.com/detail/9NBQBLKPMQC4"><img src="https://img.shields.io/badge/Microsoft%20Store-243647?style=for-the-badge&amp;logo=microsoft&amp;logoColor=white" alt="Descargar Q-Link desde Microsoft Store" /></a></p>
 </td>
 <td width="50%" valign="top" align="center">
 <img src="https://raw.githubusercontent.com/jimmyfabian26-sys/jd-dev-windows-setup/main/engrane.ico" width="78" height="78" alt="Icono Windows Setup" />
