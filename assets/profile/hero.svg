@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="234" viewBox="0 0 900 234" role="img" aria-labelledby="title desc">
+<title id="title">J.D DEV · Tecnología con propósito</title><desc id="desc">Identidad Umbral: isotipo angular con circuitos y luz azul tenue.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101114"/><stop offset="1" stop-color="#18222E"/></linearGradient><linearGradient id="edge"><stop stop-color="#AFC4D8"/><stop offset=".6" stop-color="#33465B"/><stop offset="1" stop-color="#1C2936"/></linearGradient><radialGradient id="glow"><stop stop-color="#6E91B5" stop-opacity=".21"/><stop offset="1" stop-color="#6E91B5" stop-opacity="0"/></radialGradient></defs>
+<style>.pulse{animation:breathe 5s ease-in-out infinite}@keyframes breathe{0%,100%{opacity:.42}50%{opacity:.88}}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<rect x="1" y="1" width="898" height="232" rx="21" fill="url(#bg)" stroke="#38485B" stroke-width="2"/>
+<ellipse cx="735" cy="119" rx="165" ry="112" fill="url(#glow)" class="pulse"/>
+<g fill="none" stroke="#6E91B5" stroke-opacity=".23" stroke-width="1"><path d="M570 26H666L706 66H867M603 203H690L730 163H875M806 27V51H875M805 207V184H875"/><circle cx="570" cy="26" r="3"/><circle cx="603" cy="203" r="3"/><circle cx="875" cy="163" r="3"/><circle cx="875" cy="51" r="3"/></g>
+<path d="M48 29H196" stroke="url(#edge)" stroke-width="2.5" stroke-linecap="round"/>
+<g font-family="Verdana,Arial,sans-serif"><text x="46" y="87" fill="#F5F5F5" font-size="58" font-weight="700" letter-spacing="3">J.D DEV</text><text x="48" y="121" fill="#AFC4D8" font-size="22" font-weight="600">Tecnología con propósito.</text><text x="48" y="157" fill="#D2DEE7" font-size="16">Desarrollo independiente de software</text><text x="48" y="187" fill="#AFC4D8" font-size="13" letter-spacing="2">WEB  /  DESKTOP  /  ANDROID  /  IA</text></g>
+<g transform="translate(667 48) scale(1.5)"><path d="M13 15H49V76L35 91H10V76H27L34 69V30H13Z" fill="#F5F5F5"/><path d="M58 15H78L102 39V68L78 92H58V76H72L87 61V46L72 31H58Z" fill="#F5F5F5"/><path d="M58 45L73 53L58 61Z" fill="#AFC4D8" class="pulse"/></g>
+<path d="M49 211H851" stroke="url(#edge)" stroke-width="1.2" opacity=".65"/>
+</svg>
